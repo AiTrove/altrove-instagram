@@ -1,0 +1,199 @@
+{
+ "2026-12-25/puglia-7-nights": [
+  {
+   "k": "cover",
+   "foto": "polignano1",
+   "over": "The route",
+   "t": "Puglia in 7 nights",
+   "s": "No backtracking. Nights per stop inside."
+  },
+  {
+   "k": "stop",
+   "foto": "bari",
+   "n": "1 night",
+   "t": "Bari",
+   "s": "Land here. Old town in the evening, focaccia barese for dinner."
+  },
+  {
+   "k": "stop",
+   "foto": "polignano2",
+   "n": "1 night",
+   "t": "Polignano a Mare",
+   "s": "White houses on the cliff, and a pebble cove under the old bridge."
+  },
+  {
+   "k": "stop",
+   "foto": "alberobello1",
+   "n": "2 nights",
+   "t": "Alberobello",
+   "s": "Sleep in a trullo. Use it as a base for the Itria Valley."
+  },
+  {
+   "k": "stop",
+   "foto": "ostuni1",
+   "n": "1 night",
+   "t": "Ostuni",
+   "s": "The White Town, on three hills above the olive trees."
+  },
+  {
+   "k": "stop",
+   "foto": "lecce1",
+   "n": "2 nights",
+   "t": "Lecce",
+   "s": "Golden stone, Baroque churches, a Roman theatre. Then fly home from Brindisi."
+  },
+  {
+   "k": "end",
+   "t": "Save this for your Puglia trip",
+   "s": "Tomorrow: 2 days in Kyoto."
+  }
+ ],
+ "2026-12-26/kyoto-2-days": [
+  {
+   "k": "cover",
+   "foto": "torii",
+   "over": "2 days in",
+   "t": "Kyoto",
+   "s": "East side first. West side second."
+  },
+  {
+   "k": "stop",
+   "foto": "fushimi",
+   "n": "Day 1 · Early",
+   "t": "Fushimi Inari",
+   "s": "The gates never close. Go before 8, and keep climbing past the first loop."
+  },
+  {
+   "k": "stop",
+   "foto": "kiyomizu",
+   "n": "Day 1 · Midday",
+   "t": "Kiyomizu-dera",
+   "s": "The view over the city. Then walk down through the old lanes."
+  },
+  {
+   "k": "stop",
+   "foto": "yasaka",
+   "n": "Day 1 · Evening",
+   "t": "Yasaka Shrine and Gion",
+   "s": "Lanterns on, day trips gone. Stay out of the private alleys."
+  },
+  {
+   "k": "stop",
+   "foto": "bambu",
+   "n": "Day 2 · Early",
+   "t": "Arashiyama",
+   "s": "The bamboo grove first, before the tour buses."
+  },
+  {
+   "k": "stop",
+   "foto": "kinkaku",
+   "n": "Day 2 · Afternoon",
+   "t": "Kinkaku-ji",
+   "s": "The Golden Pavilion, then the rock garden at Ryoan-ji nearby."
+  },
+  {
+   "k": "end",
+   "t": "Save this for Kyoto",
+   "s": "Tomorrow: Peru in 10 nights."
+  }
+ ],
+ "2026-12-27/peru-10-nights": [
+  {
+   "k": "cover",
+   "foto": "mpnebbia",
+   "over": "The route",
+   "t": "Peru in 10 nights",
+   "s": "In the order your lungs will like."
+  },
+  {
+   "k": "stop",
+   "foto": "lima",
+   "n": "2 nights",
+   "t": "Lima",
+   "s": "Sea level. Ocean walks in Miraflores, ceviche for lunch."
+  },
+  {
+   "k": "stop",
+   "foto": "arequipa",
+   "n": "2 nights",
+   "t": "Arequipa",
+   "s": "White stone, volcanoes, about 2,300 m. Your first step up."
+  },
+  {
+   "k": "stop",
+   "foto": "valle",
+   "n": "2 nights",
+   "t": "Sacred Valley",
+   "s": "Land in Cusco, but sleep down here, around 2,800 m."
+  },
+  {
+   "k": "stop",
+   "foto": "machu",
+   "n": "1 night",
+   "t": "Machu Picchu",
+   "s": "Take the train, sleep below, go up early. Ticket first, everything else after."
+  },
+  {
+   "k": "stop",
+   "foto": "cusco",
+   "n": "3 nights",
+   "t": "Cusco",
+   "s": "3,400 m. Leave it for last, when you are used to it."
+  },
+  {
+   "k": "end",
+   "t": "Save this for your Peru trip",
+   "s": "Tomorrow: when to go to Morocco."
+  }
+ ],
+ "2026-12-28/morocco-when-to-go": [
+  {
+   "k": "cover",
+   "foto": "koutoubia",
+   "over": "When to go to",
+   "t": "Morocco",
+   "s": "It depends which Morocco you want."
+  },
+  {
+   "k": "stop",
+   "foto": "chef",
+   "n": "March – May",
+   "t": "The all-rounder",
+   "s": "Green mountains and warm days. Cities, hills and desert all work.",
+   "pos": "2% 50%"
+  },
+  {
+   "k": "stop",
+   "foto": "essa",
+   "n": "June – August",
+   "t": "Go to the coast",
+   "s": "Inland can pass 40°C. Essaouira stays breezy."
+  },
+  {
+   "k": "stop",
+   "foto": "dune",
+   "n": "September – November",
+   "t": "Desert season",
+   "s": "The heat drops and the camps reopen. Pack a layer for the night."
+  },
+  {
+   "k": "stop",
+   "foto": "palme",
+   "n": "December – February",
+   "t": "Winter sun",
+   "s": "Mild days in Marrakesh, cold nights, snow on the Atlas."
+  },
+  {
+   "k": "stop",
+   "foto": "porta",
+   "n": "The tip",
+   "t": "Check Ramadan",
+   "s": "In 2027 it runs from about 8 February to 9 March. Many cafés close by day."
+  },
+  {
+   "k": "end",
+   "t": "Save this before you book",
+   "s": "Desert or coast?"
+  }
+ ]
+}

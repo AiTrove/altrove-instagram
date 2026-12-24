@@ -1,58 +1,72 @@
 [
  {
-  "chiave": "alba",
-  "file": "File:Alba Di Polignano.jpg",
-  "autore": "Gianluca972",
-  "licenza": "CC0",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Alba_Di_Polignano.jpg",
-  "modifiche": "ritagliata, con testo sopra"
+  "file": "File:Alpacas in Vinicunca.jpg",
+  "lic": "CC BY 2.0",
+  "art": "Alec Gamoff",
+  "d": "Image is free of use. Please give credits",
+  "data": "2018-07-16",
+  "w": 3597,
+  "h": 2365,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Alpacas_in_Vinicunca.jpg"
  },
  {
-  "chiave": "bari",
-  "file": "File:Ancient Roman columns, Bari.jpg",
-  "autore": "Bernard Gagnon",
-  "licenza": "CC0",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Ancient_Roman_columns,_Bari.jpg",
-  "modifiche": "ritagliata, con testo sopra"
+  "file": "File:972 - Lima, Peru.jpg",
+  "lic": "CC BY 2.0",
+  "art": "andrew campbell",
+  "d": "Building",
+  "data": "2018-06-21",
+  "w": 5152,
+  "h": 3864,
+  "pagina": "https://commons.wikimedia.org/wiki/File:972_-_Lima,_Peru.jpg"
  },
  {
-  "chiave": "polignano1",
-  "file": "File:Lama Monachile 2022 (2).jpg",
-  "autore": "Photo2023",
-  "licenza": "CC BY 4.0",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Lama_Monachile_2022_(2).jpg",
-  "modifiche": "ritagliata, con testo sopra"
+  "file": "File:Street scene in Arequipa, Peru.jpg",
+  "lic": "CC BY 4.0",
+  "art": "Havardtl",
+  "d": "Street scene in Arequipa, Peru with red car and volcanoe in the background.",
+  "data": "2017-10-05",
+  "w": 5760,
+  "h": 3840,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Street_scene_in_Arequipa,_Peru.jpg"
  },
  {
-  "chiave": "alberobello3",
-  "file": "File:Alberobello - Carrer.jpg",
-  "autore": "Lohen11",
-  "licenza": "CC BY 4.0",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Alberobello_-_Carrer.jpg",
-  "modifiche": "ritagliata, con testo sopra"
+  "file": "File:Ollantaytambo 20.jpg",
+  "lic": "CC BY 2.0",
+  "art": "Chuck Moravec",
+  "d": "Sacred Valley from Ollantaytambo",
+  "data": "2014-07-05",
+  "w": 4000,
+  "h": 3000,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ollantaytambo_20.jpg"
  },
  {
-  "chiave": "ostuni1",
-  "file": "File:Ostuni, veduta 05.jpg",
-  "autore": "Sailko",
-  "licenza": "CC BY 3.0",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Ostuni,_veduta_05.jpg",
-  "modifiche": "ritagliata, con testo sopra"
+  "file": "File:Flickr - ggallice - Machu Picchu (1).jpg",
+  "lic": "CC BY 2.0",
+  "art": "Geoff Gallice from Gainesville, FL, USA",
+  "d": "Machu Picchu",
+  "data": "2012-03-23",
+  "w": 3519,
+  "h": 2346,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Machu_Picchu_(1).jpg"
  },
  {
-  "chiave": "lecce2",
-  "file": "File:Ghostly night life at Porta Napoli in Lecce, Apulia, Southern Italy - 50358829332.jpg",
-  "autore": "Ralf Steinberger",
-  "licenza": "CC BY 2.0",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Ghostly_night_life_at_Porta_Napoli_in_Lecce,_Apulia,_Southern_Italy_-_50358829332.jpg",
-  "modifiche": "ritagliata, con testo sopra"
+  "file": "File:Cusco, main square.jpg",
+  "lic": "CC BY 2.0",
+  "art": "Hans Brian Brandsberg Berg",
+  "d": "View of the main square of Cusco",
+  "data": "2006-09-24",
+  "w": 3456,
+  "h": 2304,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cusco,_main_square.jpg"
  },
  {
-  "chiave": "mare1",
-  "file": "File:Torre Sant'Andrea.jpg",
-  "autore": "Emanuele Petrachi (Petrescu)",
-  "licenza": "CC BY 3.0",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Torre_Sant'Andrea.jpg",
-  "modifiche": "ritagliata, con testo sopra"
+  "file": "File:View of the Rainbow mountain.jpg",
+  "lic": "CC BY 2.0",
+  "art": "Brian Jeffery Beggerly",
+  "d": "The Rainbow Mountain, Vinicunca. It's worth the hike. Cuzco, Peru, May 2019",
+  "data": "2019-05-02",
+  "w": 5472,
+  "h": 3648,
+  "pagina": "https://commons.wikimedia.org/wiki/File:View_of_the_Rainbow_mountain.jpg"
  }
 ]

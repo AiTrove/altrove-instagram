@@ -1,50 +1,62 @@
 [
  {
-  "chiave": "polignano1",
   "file": "File:Lama Monachile 2022 (2).jpg",
-  "autore": "Photo2023",
-  "licenza": "CC BY 4.0",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Lama_Monachile_2022_(2).jpg",
-  "modifiche": "ritagliata, con testo sopra"
+  "lic": "CC BY 4.0",
+  "art": "Photo2023",
+  "d": "Lama Monachile",
+  "data": "2022-06-16",
+  "w": 3024,
+  "h": 4032,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lama_Monachile_2022_(2).jpg"
  },
  {
-  "chiave": "bari",
   "file": "File:Ancient Roman columns, Bari.jpg",
-  "autore": "Bernard Gagnon",
-  "licenza": "CC0",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Ancient_Roman_columns,_Bari.jpg",
-  "modifiche": "ritagliata, con testo sopra"
+  "lic": "CC0",
+  "art": "Bernard Gagnon",
+  "d": "Santa Maria del Buonconsiglio, Bari, Italy",
+  "data": "2022-04-29",
+  "w": 5184,
+  "h": 3456,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ancient_Roman_columns,_Bari.jpg"
  },
  {
-  "chiave": "polignano2",
   "file": "File:Lama Monachile 2022.jpg",
-  "autore": "Photo2023",
-  "licenza": "CC BY 4.0",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Lama_Monachile_2022.jpg",
-  "modifiche": "ritagliata, con testo sopra"
+  "lic": "CC BY 4.0",
+  "art": "Photo2023",
+  "d": "Lama Monachile",
+  "data": "2022-06-16",
+  "w": 4032,
+  "h": 3024,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lama_Monachile_2022.jpg"
  },
  {
-  "chiave": "alberobello1",
   "file": "File:Alberobello, Italy 03.jpg",
-  "autore": "Bernard Gagnon",
-  "licenza": "CC0",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Alberobello,_Italy_03.jpg",
-  "modifiche": "ritagliata, con testo sopra"
+  "lic": "CC0",
+  "art": "Bernard Gagnon",
+  "d": "Trullo in Alberobello, Italy",
+  "data": "2022-04-30",
+  "w": 4296,
+  "h": 2864,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Alberobello,_Italy_03.jpg"
  },
  {
-  "chiave": "ostuni1",
   "file": "File:Ostuni, veduta 05.jpg",
-  "autore": "Sailko",
-  "licenza": "CC BY 3.0",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Ostuni,_veduta_05.jpg",
-  "modifiche": "ritagliata, con testo sopra"
+  "lic": "CC BY 3.0",
+  "art": "Sailko",
+  "d": "Ostuni",
+  "data": "2016-08-14",
+  "w": 3000,
+  "h": 1685,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ostuni,_veduta_05.jpg"
  },
  {
-  "chiave": "lecce1",
   "file": "File:Ancient Roman theatre (Lecce) 02.jpg",
-  "autore": "Bernard Gagnon",
-  "licenza": "CC0",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Ancient_Roman_theatre_(Lecce)_02.jpg",
-  "modifiche": "ritagliata, con testo sopra"
+  "lic": "CC0",
+  "art": "Bernard Gagnon",
+  "d": "Ancient Roman theatre of Lecce",
+  "data": "2022-05-01",
+  "w": 5027,
+  "h": 3351,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ancient_Roman_theatre_(Lecce)_02.jpg"
  }
 ]

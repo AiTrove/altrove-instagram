@@ -1,50 +1,62 @@
 [
  {
-  "chiave": "alberobello2",
-  "file": "File:Alberobello, Italy 02.jpg",
-  "autore": "Bernard Gagnon",
-  "licenza": "CC0",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Alberobello,_Italy_02.jpg",
-  "modifiche": "ritagliata, con testo sopra"
+  "file": "File:Flickr - ggallice - Machu Picchu (1).jpg",
+  "lic": "CC BY 2.0",
+  "art": "Geoff Gallice from Gainesville, FL, USA",
+  "d": "Machu Picchu",
+  "data": "2012-03-23",
+  "w": 3519,
+  "h": 2346,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Machu_Picchu_(1).jpg"
  },
  {
-  "chiave": "alberobello3",
-  "file": "File:Alberobello - Carrer.jpg",
-  "autore": "Lohen11",
-  "licenza": "CC BY 4.0",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Alberobello_-_Carrer.jpg",
-  "modifiche": "ritagliata, con testo sopra"
+  "file": "File:972 - Lima, Peru.jpg",
+  "lic": "CC BY 2.0",
+  "art": "andrew campbell",
+  "d": "Building",
+  "data": "2018-06-21",
+  "w": 5152,
+  "h": 3864,
+  "pagina": "https://commons.wikimedia.org/wiki/File:972_-_Lima,_Peru.jpg"
  },
  {
-  "chiave": "locorotondo",
-  "file": "File:DSC00488 Panorama Locorotondo.jpg",
-  "autore": "FalantoTaras",
-  "licenza": "CC BY 4.0",
-  "pagina": "https://commons.wikimedia.org/wiki/File:DSC00488_Panorama_Locorotondo.jpg",
-  "modifiche": "ritagliata, con testo sopra"
+  "file": "File:Street scene in Arequipa, Peru.jpg",
+  "lic": "CC BY 4.0",
+  "art": "Havardtl",
+  "d": "Street scene in Arequipa, Peru with red car and volcanoe in the background.",
+  "data": "2017-10-05",
+  "w": 5760,
+  "h": 3840,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Street_scene_in_Arequipa,_Peru.jpg"
  },
  {
-  "chiave": "martina",
-  "file": "File:Martina Franca (14258480747).jpg",
-  "autore": "Martin de Lusenet from Heemskerk, Netherlands",
-  "licenza": "CC BY 2.0",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Martina_Franca_(14258480747).jpg",
-  "modifiche": "ritagliata, con testo sopra"
+  "file": "File:Ollantaytambo 20.jpg",
+  "lic": "CC BY 2.0",
+  "art": "Chuck Moravec",
+  "d": "Sacred Valley from Ollantaytambo",
+  "data": "2014-07-05",
+  "w": 4000,
+  "h": 3000,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ollantaytambo_20.jpg"
  },
  {
-  "chiave": "ostuni2",
-  "file": "File:Ostuni, veduta 01.jpg",
-  "autore": "Sailko",
-  "licenza": "CC BY 3.0",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Ostuni,_veduta_01.jpg",
-  "modifiche": "ritagliata, con testo sopra"
+  "file": "File:05 Una and Macho Picchu Machu Picchu Peru 2524 (15164014022).jpg",
+  "lic": "CC BY 2.0",
+  "art": "bobistraveling",
+  "d": "05 Una and Macho Picchu Machu Picchu Peru 2524",
+  "data": "2014-08-23",
+  "w": 4320,
+  "h": 3240,
+  "pagina": "https://commons.wikimedia.org/wiki/File:05_Una_and_Macho_Picchu_Machu_Picchu_Peru_2524_(15164014022).jpg"
  },
  {
-  "chiave": "trullonotte",
-  "file": "File:Alberobello (4).jpg",
-  "autore": "ReMagio at Italian Wikipedia",
-  "licenza": "Public domain",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Alberobello_(4).jpg",
-  "modifiche": "ritagliata, con testo sopra"
+  "file": "File:Cusco, main square.jpg",
+  "lic": "CC BY 2.0",
+  "art": "Hans Brian Brandsberg Berg",
+  "d": "View of the main square of Cusco",
+  "data": "2006-09-24",
+  "w": 3456,
+  "h": 2304,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cusco,_main_square.jpg"
  }
 ]
