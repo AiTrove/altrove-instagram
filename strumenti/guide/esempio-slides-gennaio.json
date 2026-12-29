@@ -1,0 +1,314 @@
+{
+ "2026-12-30/cape-town-2-days": [
+  {
+   "k": "cover",
+   "foto": "ctcover",
+   "over": "2 days in",
+   "t": "Cape Town",
+   "s": "The mountain goes first. Always.",
+   "pos": "62% 50%"
+  },
+  {
+   "k": "stop",
+   "foto": "tavola",
+   "n": "Day 1 · Early",
+   "t": "Table Mountain",
+   "s": "First clear, calm morning you get. Strong wind stops the cable car.",
+   "pos": "70% 50%"
+  },
+  {
+   "k": "stop",
+   "foto": "bokaap",
+   "n": "Day 1 · Midday",
+   "t": "Bo-Kaap",
+   "s": "Bright houses under the mountain. People live here: ask before you take photos.",
+   "pos": "45% 50%"
+  },
+  {
+   "k": "stop",
+   "foto": "ctsole",
+   "n": "Day 1 · Sunset",
+   "t": "Camps Bay",
+   "s": "The sun drops straight into the Atlantic.",
+   "pos": "30% 50%"
+  },
+  {
+   "k": "stop",
+   "foto": "PINGUINO",
+   "n": "Day 2 · Early",
+   "t": "Boulders",
+   "s": "African penguins, right by the boardwalks, near Simon's Town."
+  },
+  {
+   "k": "stop",
+   "foto": "capepoint",
+   "n": "Day 2 · Midday",
+   "t": "Cape Point",
+   "s": "Cliffs, wind, and the Cape of Good Hope just next door.",
+   "pos": "40% 50%"
+  },
+  {
+   "k": "end",
+   "t": "Save this for Cape Town",
+   "s": "Tomorrow: the best month for New Zealand."
+  }
+ ],
+ "2026-12-31/new-zealand-when-to-go": [
+  {
+   "k": "cover",
+   "foto": "nzcover",
+   "over": "When to go to",
+   "t": "New Zealand",
+   "s": "Flip your calendar. Summer is December.",
+   "pos": "62% 50%",
+   "fs": 168
+  },
+  {
+   "k": "stop",
+   "foto": "nzestate",
+   "n": "December – February",
+   "t": "Summer",
+   "s": "Long days, lakes, the coast. Also the busiest and the first to sell out.",
+   "pos": "38% 50%"
+  },
+  {
+   "k": "stop",
+   "foto": "nzautunno",
+   "n": "March – May",
+   "t": "Autumn",
+   "s": "Fewer people, and the South Island turns gold.",
+   "pos": "70% 50%"
+  },
+  {
+   "k": "stop",
+   "foto": "nzinverno",
+   "n": "June – early October",
+   "t": "Snow season",
+   "s": "Skiing around Queenstown. Quiet lakes, white peaks.",
+   "pos": "88% 50%"
+  },
+  {
+   "k": "stop",
+   "foto": "nzlupini",
+   "n": "November – December",
+   "t": "Lupins",
+   "s": "Around Lake Tekapo, usually from mid-November to December."
+  },
+  {
+   "k": "stop",
+   "foto": "milford",
+   "n": "The tip",
+   "t": "Rain is good news",
+   "s": "Milford Sound is one of the wettest places on Earth. Rain turns the walls into waterfalls.",
+   "pos": "38% 50%"
+  },
+  {
+   "k": "end",
+   "t": "Save this before you book",
+   "s": "Tomorrow: 12 months, 12 places."
+  }
+ ],
+ "2027-01-02/mexico-city-2-days": [
+  {
+   "k": "cover",
+   "foto": "MEXCOVER",
+   "over": "2 days in",
+   "t": "Mexico City",
+   "s": "Any two days. Just not a Monday.",
+   "pos": "50% 50%",
+   "fs": 168
+  },
+  {
+   "k": "stop",
+   "foto": "cattedrale",
+   "n": "Day 1 · Early",
+   "t": "Centro Histórico",
+   "s": "The cathedral and the Zócalo, before the crowds.",
+   "pos": "55% 50%"
+  },
+  {
+   "k": "stop",
+   "foto": "TEMPLO",
+   "n": "Day 1 · Midday",
+   "t": "Templo Mayor",
+   "s": "An Aztec temple, right behind the cathedral."
+  },
+  {
+   "k": "stop",
+   "foto": "casaazul",
+   "n": "Day 2 · Early",
+   "t": "Casa Azul",
+   "s": "Frida Kahlo's blue house. Tickets can sell out weeks ahead.",
+   "pos": "30% 50%"
+  },
+  {
+   "k": "stop",
+   "foto": "XOCHI2",
+   "n": "Day 2 · Afternoon",
+   "t": "Xochimilco",
+   "s": "Painted boats on old Aztec canals.",
+   "pos": "35% 50%"
+  },
+  {
+   "k": "stop",
+   "foto": "MEXTIP",
+   "n": "The tip",
+   "t": "Skip Monday",
+   "s": "Casa Azul and the Museum of Anthropology are both closed."
+  },
+  {
+   "k": "end",
+   "t": "Save this for Mexico City",
+   "s": "Tomorrow: Vietnam in 10 nights."
+  }
+ ],
+ "2027-01-03/vietnam-10-nights": [
+  {
+   "k": "cover",
+   "foto": "halong",
+   "over": "The route",
+   "t": "Vietnam in 10 nights",
+   "s": "North to south, one way.",
+   "pos": "72% 50%"
+  },
+  {
+   "k": "stop",
+   "foto": "hanoi",
+   "n": "2 nights",
+   "t": "Hanoi",
+   "s": "Land here. Lake, old quarter, street food.",
+   "pos": "45% 50%"
+  },
+  {
+   "k": "stop",
+   "foto": "HALONG2",
+   "n": "1 night",
+   "t": "Ha Long Bay",
+   "s": "Sleep on the boat, about 2 and a half hours from Hanoi."
+  },
+  {
+   "k": "stop",
+   "foto": "HUE",
+   "n": "2 nights",
+   "t": "Hue",
+   "s": "The old imperial capital: a walled citadel, and pagodas by the river."
+  },
+  {
+   "k": "stop",
+   "foto": "HOIAN",
+   "n": "3 nights",
+   "t": "Hoi An",
+   "s": "Lanterns, tailors, rice fields. The slow part."
+  },
+  {
+   "k": "stop",
+   "foto": "SAIGON",
+   "n": "2 nights",
+   "t": "Ho Chi Minh City",
+   "s": "Loud, late, delicious. Fly home from here."
+  },
+  {
+   "k": "end",
+   "t": "Save this for Vietnam",
+   "s": "Tomorrow: 2 days in Istanbul."
+  }
+ ],
+ "2027-01-04/istanbul-2-days": [
+  {
+   "k": "cover",
+   "foto": "istcover",
+   "over": "2 days in",
+   "t": "Istanbul",
+   "s": "Two continents. One ferry ticket apart.",
+   "pos": "50% 50%"
+  },
+  {
+   "k": "stop",
+   "foto": "CISTERNA",
+   "n": "Day 1 · Early",
+   "t": "Basilica Cistern",
+   "s": "Steps from Hagia Sophia, which closes to visitors around midday on Fridays."
+  },
+  {
+   "k": "stop",
+   "foto": "balat",
+   "n": "Day 1 · Afternoon",
+   "t": "Balat",
+   "s": "Steep streets, painted houses, slow coffee."
+  },
+  {
+   "k": "stop",
+   "foto": "TRAGHETTO",
+   "n": "Day 2 · Afternoon",
+   "t": "The ferry to Kadıköy",
+   "s": "About 20 minutes, and you're in Asia."
+  },
+  {
+   "k": "stop",
+   "foto": "torresole",
+   "n": "Day 2 · Sunset",
+   "t": "Maiden's Tower",
+   "s": "Watch it from the Asian shore, with the old city behind.",
+   "pos": "78% 50%"
+  },
+  {
+   "k": "stop",
+   "foto": "BOTTEGA",
+   "n": "The tip",
+   "t": "Check the day",
+   "s": "Topkapı Palace closes on Tuesdays. The Grand Bazaar closes on Sundays."
+  },
+  {
+   "k": "end",
+   "t": "Save this for Istanbul",
+   "s": "Tomorrow: 4 tickets to book before your flight."
+  }
+ ],
+ "2027-01-05/book-before-you-fly": [
+  {
+   "k": "cover",
+   "foto": "machu",
+   "over": "Before you book the flight",
+   "t": "4 tickets to check first",
+   "s": "The flight is the easy part.",
+   "pos": "50% 50%",
+   "fs": 140
+  },
+  {
+   "k": "stop",
+   "foto": "mpnebbia",
+   "n": "Peru",
+   "t": "Machu Picchu",
+   "s": "Limited entries, with a fixed time and circuit on every ticket."
+  },
+  {
+   "k": "stop",
+   "foto": "casaazul",
+   "n": "Mexico City",
+   "t": "Casa Azul",
+   "s": "Frida Kahlo's house can sell out weeks ahead.",
+   "pos": "30% 50%"
+  },
+  {
+   "k": "stop",
+   "foto": "milford",
+   "n": "New Zealand",
+   "t": "Milford Track",
+   "s": "Hut places for the whole summer go on sale months before.",
+   "pos": "38% 50%"
+  },
+  {
+   "k": "stop",
+   "foto": "tavola",
+   "n": "Cape Town",
+   "t": "Table Mountain",
+   "s": "Cable car tickets are online only. Yours lasts 7 days, so wait for a calm one.",
+   "pos": "70% 50%"
+  },
+  {
+   "k": "end",
+   "t": "Save this for your next trip",
+   "s": "Which one is on your list?"
+  }
+ ]
+}
